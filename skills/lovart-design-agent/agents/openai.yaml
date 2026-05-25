@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lovart Design Agent"
+  short_description: "Operate Lovart ChatCanvas workflows"
+  default_prompt: "Use $lovart-design-agent to create, edit, layer, and export assets in Lovart."
